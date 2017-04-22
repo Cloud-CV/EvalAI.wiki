@@ -1,1 +1,7 @@
-Welcome to the EvalAI wiki!
+Thank you for your interest in contributing to the EvalAI project and making it easier for researchers, students and developers to develop and use state-of-the-art algorithms as a service.
+
+There are many ways to help out, from creating a new issue on [Issues Page](https://github.com/Cloud-CV/EvalAI/issues) to fixing a bug in the [codebase](https://github.com/Cloud-CV/EvalAI). Don't be discouraged if you're new to "open source", or if you're still a student -- many of our contributors are, too. The main thing is that you care about helping more people around the world to learn things better, and that you're responsible and reliable. We'd also be happy to provide mentorship and support if this is your first time contributing to an open source project.
+
+If you run into any problems, please log an issue on our [issue tracker](https://github.com/Cloud-CV/EvalAI/issues/), or post to our [developer mailing list](https://groups.google.com/forum/?fromgroups#!forum/evalai).
+
+Finally, if you'd like to help, but aren't sure how -- please let us know. The EvalAI project is very multi-faceted, and we'll almost certainly be able to find something matching your interests and skills. If you'd like to help, you can contact us at [EvalAI@](https://groups.google.com/forum/?fromgroups#!forum/evalai), or at admin@cloudcv.org.
