@@ -1,72 +1,141 @@
-## Privacy Policy
+# Privacy Policy
 
-### Outercurve Foundation Online Privacy Statement
+This privacy policy has been compiled to better serve those who are concerned with how their 'Personally Identifiable Information' (PII) is being used online. PII, as described in US privacy law and information security, is information that can be used on its own or with other information to identify, contact, or locate a single person, or to identify an individual in context. Please read our privacy policy carefully to get a clear understanding of how we collect, use, protect or otherwise handle your Personally Identifiable Information in accordance with our website.
 
-Your privacy is important to the Outercurve Foundation (Outercurve). Our goal is to provide you with a personalized online experience that provides you with the information, resources, and services that are most relevant and helpful to you. This Privacy Statement has been written to describe the conditions under which this Web site is being made available to you. The Privacy Statement discusses, among other things, how data obtained during your visit to this Web site may be collected and used. We strongly recommend that you read the Privacy Statement carefully. By using this Web site, you agree to be bound by the terms of this Privacy Statement. If you do not accept the terms of the Privacy Statement, you are directed to discontinue accessing or otherwise using the Web site or any materials obtained from it. If you are dissatisfied with the Web site, by all means contact us at info@outercurve.orgotherwise, your only recourse is to disconnect from this site and refrain from visiting the site in the future.
+**What personal information do we collect from the people that visit our blog, website or app?**
 
-The process of maintaining a Web site is an evolving one, and Outercurve may decide at some point in the future, without advance notice, to modify the terms of this Privacy Statement. Your use of the Web site, or materials obtained from the Web site, indicates your assent to the Privacy Statement at the time of such use. The effective Privacy Statement will be posted on the Web site, and you should check upon every visit for any changes.
+When ordering or registering on our site, as appropriate, you may be asked to enter your name, email address, mailing address or other details to help you with your experience.
 
-### Sites Covered by this Privacy Statement
-This Privacy Statement applies to all Outercurve-maintained Web sites, domains, information portals, and registries.
+**When do we collect information?**
 
-### Children's Privacy
+We collect information from you when you register on our site, subscribe to a newsletter, fill out a form or enter information on our site.
 
-Outercurve is committed to protecting the privacy needs of children, and we encourage parents and guardians to take an active role in their children's online activities and interests. Outercurve does not intentionally collect information from children under the age of 13, and Outercurve does not target its Web site to children.
+**How do we use your information?**
 
-### Links to Non-Outercurve Web Sites
+We may use the information we collect from you when you register, make a purchase, sign up for our newsletter, respond to a survey or marketing communication, surf the website, or use certain other site features in the following ways:
 
-Outercurve’s Web site may provide links to third-party Web sites for the convenience of our users. If you access those links, you will leave the Outercurve Web site. Outercurve does not control these third-party Web sites and cannot represent that their policies and practices will be consistent with this Privacy Statement. For example, other Web sites may collect or use personal information about you in a manner different from that described in this document. Therefore, you should use other Web sites with caution, and you do so at your own risk. We encourage you to review the privacy policy of any Web site before submitting personal information.
-### TYPES OF INFORMATION WE COLLECT
+*   To personalize your experience and to allow us to deliver the type of content and product offerings in which you are most interested.
+*   To improve our website in order to better serve you.
+*   To allow us to better service you in responding to your customer service requests.
+*   To ask for ratings and reviews of services or products
 
-#### Non-Personal Information
+**How do we protect your information?**
 
-Non-personal information is data about usage and service operation that is not directly associated with a specific personal identity. Outercurve may collect and analyze non-personal information to evaluate how visitors use the Outercurve Web site.
+We do not use vulnerability scanning and/or scanning to PCI standards.
 
-### Aggregate Information
+We only provide articles and information. We never ask for credit card numbers.
 
-Outercurve may gather aggregate information, which refers to information your computer automatically provides to us and which cannot be tied back to you as a specific individual. Examples include referral data (the Web sites you visited just before and just after our site), the pages viewed, time spent at our Web site, and Internet Protocol (IP) addresses. An IP address is a number that is automatically assigned to your computer whenever you access the Internet. For example, when you request a page from one of our sites, our servers log your IP address to create aggregate reports on user demographics and traffic patterns and for purposes of system administration.
+We do not use Malware Scanning.
 
-### Log Files
+Your personal information is contained behind secured networks and is only accessible by a limited number of persons who have special access rights to such systems, and are required to keep the information confidential. In addition, all sensitive/credit information you supply is encrypted via Secure Socket Layer (SSL) technology.
 
-Every time you request or download a file from the Web site, Outercurve may store data about these events and your IP address in a log file. Outercurve may use this information to analyze trends, administer the Web site, track users' movements, and gather broad demographic information for aggregate use or for other business purposes.
+We implement a variety of security measures when a user enters, submits, or accesses their information to maintain the safety of your personal information.
 
-### Cookies
+All transactions are processed through a gateway provider and are not stored or processed on our servers.
 
-Our site may use a feature of your browser to set a "cookie" on your computer. Cookies are small packets of information that a Web site's computer stores on your computer. Outercurve's Web site can then read the cookies whenever you visit our site. We may use cookies in a number of ways, such as to save your password so you don't have to re-enter it each time you visit our site, to deliver content specific to your interests and to track the pages you've visited. These cookies allow us to use the information we collect to customize your Outercurve experience so that your visit to our site is as relevant and as valuable to you as possible.
-Most browser software can be set up to deal with cookies. You may modify your browser preference to provide you with choices relating to cookies. You have the choice to accept all cookies, to be notified when a cookie is set or to reject all cookies. If you choose to reject cookies, certain of the functions and conveniences of our Web site may not work properly, and you may be unable to use those Outercurve services that require registration in order to participate, or you will have to re-register each time you visit our site. Most browsers offer instructions on how to reset the browser to reject cookies in the "Help" section of the toolbar. We do not link non-personal information from cookies to personally identifiable information without your permission.
+**Do we use 'cookies'?**
 
-### Web Beacons
+Yes. Cookies are small files that a site or its service provider transfers to your computer's hard drive through your Web browser (if you allow) that enables the site's or service provider's systems to recognize your browser and capture and remember certain information. For instance, we use cookies to help us remember and process the items in your shopping cart. They are also used to help us understand your preferences based on previous or current site activity, which enables us to provide you with improved services. We also use cookies to help us compile aggregate data about site traffic and site interaction so that we can offer better site experiences and tools in the future.
 
-Outercurve’s Web site also may use Web beacons to collect non-personal information about your use of our Web site and the Web sites of selected sponsors and advertisers, your use of special promotions or newsletters, and other activities. The information collected by Web beacons allows us to statistically monitor how many people are using our Web site and selected sponsors' sites; how many people open our emails; and for what purposes these actions are being taken. Our Web beacons are not used to track your activity outside of our Web site or those of our sponsors. Outercurve does not link non-personal information from Web beacons to personally identifiable information without your permission.
+**We use cookies to:**
 
-### Personal Information
+*   Help remember and process the items in the shopping cart.
+*   Compile aggregate data about site traffic and site interactions in order to offer better site experiences and tools in the future. We may also use trusted third-party services that track this information on our behalf.
 
-Personal information is information that is associated with your name or personal identity. Outercurve uses personal information to better understand your needs and interests and to provide you with better service. On some Outercurve Web pages, you may be able to request information, subscribe to mailing lists, participate in online discussions, collaborate on documents, provide feedback, submit information into registries, register for events, apply for membership, or join technical committees or working groups. The types of personal information you provide to us on these pages may include name, address, phone number, email address, user IDs, passwords, billing information, or other information.
+You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies. You do this through your browser settings. Since browser is a little different, look at your browser's Help Menu to learn the correct way to modify your cookies.
 
-### HOW WE USE YOUR INFORMATION
+**If users disable cookies in their browser:**
 
-Outercurve may use non-personal data that is aggregated for reporting about Outercurve Web site usability, performance, and effectiveness. It may be used to improve the experience, usability, and content of the site.
+If you turn cookies off, Some of the features that make your site experience more efficient may not function properly.Some of the features that make your site experience more efficient and may not function properly.
 
-### Information Sharing
+**Third-party disclosure**
 
-Outercurve does not sell, rent, or lease any individual's personal information or lists of email addresses to anyone for marketing purposes, and we take commercially reasonable steps to maintain the security of this information. However, Outercurve reserves the right to supply any such information to any organization into which Outercurve may merge in the future or to which it may make any transfer in order to enable a third party to continue part or all of the Council's mission. We also reserve the right to release personal information to protect our systems or business, when we reasonably believe you to be in violation of our Terms of Use or if we reasonably believe you to have initiated or participated in any illegal activity. In addition, please be aware that in certain circumstances, Outercurve may be obligated to release your personal information pursuant to judicial or other government subpoenas, warrants, or other orders.
+We do not sell, trade, or otherwise transfer to outside parties your Personally Identifiable Information.
 
-In keeping with our open process, Outercurve may maintain publicly accessible archives for the vast majority of our activities. For example, posting an email message to any Outercurve-hosted mail list or discussion forum, subscribing to any Outercurve newsletter or registering for one of our public meetings may result in your email address becoming part of the publicly accessible archives.
+**Third-party links**
 
-Please remember that any information (including personal information) that you disclose in public areas of our Web site, such as forums, message boards, and news groups, becomes public information that others may collect, circulate, and use. Because we cannot and do not control the acts of others, you should exercise caution when deciding to disclose information about yourself or others in public forums such as these.
+We do not include or offer third-party products or services on our website.
 
-Given the international scope of Outercurve, personal information may be visible to persons outside your country of residence, including to persons in countries that your own country's privacy laws and regulations deem deficient in ensuring an adequate level of protection for such information. If you are unsure whether this privacy statement is in conflict with applicable local rules, you should not submit your information. If you are located within the European Union, you should note that your information will be transferred to the United States, which is deemed by the European Union to have inadequate data protection. Nevertheless, in accordance with local laws implementing European Union Directive 95/46/EC of 24 October 1995 on the protection of individuals with regard to the processing of personal data and on the free movement of such data ("EU Privacy Directive"), individuals located in countries outside of the United States of America who submit personal information do thereby consent to the general use of such information as provided in this Privacy Statement and to its transfer to and/or storage in the United States of America.
+**Google**
 
-If you do not want your personal information collected and used by Outercurve, please do not visit Outercurve’s Web site or apply for participation status.
+Google's advertising requirements can be summed up by Google's Advertising Principles. They are put in place to provide a positive experience for users. [https://support.google.com/adwordspolicy/answer/1316548?hl=en](https://support.google.com/adwordspolicy/answer/1316548?hl=en)
 
-### Security
+We use Google AdSense Advertising on our website.
 
-Outercurve makes every effort to protect personal information by users of the Web site, including using firewalls and other security measures on its servers. No server, however, is 100% secure, and you should take this into account when submitting personal or confidential information about yourself on any Web site, including this one. Much of the personal information is used in conjunction with participation-level services such as collaboration and discussion, so some types of personal information such as your name, company affiliation, and email address will be visible to other Outercurve participators and to the public. Outercurve assumes no liability for the interception, alteration, or misuse of the information you provide. You alone are responsible for maintaining the secrecy of your personal information. Please use care when you access this Web site and provide personal information.
+Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of the DART cookie enables it to serve ads to our users based on previous visits to our site and other sites on the Internet. Users may opt-out of the use of the DART cookie by visiting the Google Ad and Content Network privacy policy.
 
-### Opting Out
+**We have implemented the following:**
 
-From time to time Outercurve may email you electronic newsletters, announcements, surveys or other information. If you prefer not to receive any or all of these communications, you may opt out by following the directions provided within the electronic newsletters and announcements.
+*   Demographics and Interests Reporting
 
-### Contacting Us
+We, along with third-party vendors such as Google use first-party cookies (such as the Google Analytics cookies) and third-party cookies (such as the DoubleClick cookie) or other third-party identifiers together to compile data regarding user interactions with ad impressions and other ad service functions as they relate to our website.
 
-Questions about this Privacy Statement can be directed to info@outercurve.org.
+**Opting out:**
+
+Users can set preferences for how Google advertises to you using the Google Ad Settings page. Alternatively, you can opt out by visiting the Network Advertising Initiative Opt Out page or by using the Google Analytics Opt Out Browser add on.
+
+**California Online Privacy Protection Act**
+
+CalOPPA is the first state law in the nation to require commercial websites and online services to post a privacy policy. The law's reach stretches well beyond California to require any person or company in the United States (and conceivably the world) that operates websites collecting Personally Identifiable Information from California consumers to post a conspicuous privacy policy on its website stating exactly the information being collected and those inpiduals or companies with whom it is being shared. - See more at: [http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf](http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf)
+
+**According to CalOPPA, we agree to the following:**
+
+Users can visit our site anonymously.
+
+Once this privacy policy is created, we will add a link to it on our home page or as a minimum, on the first significant page after entering our website.
+
+Our Privacy Policy link includes the word 'Privacy' and can easily be found on the page specified above.
+
+You will be notified of any Privacy Policy changes:
+
+*   On our Privacy Policy Page
+
+Can change your personal information:
+
+*   By emailing us
+
+**How does our site handle Do Not Track signals?**
+
+We honor Do Not Track signals and Do Not Track, plant cookies, or use advertising when a Do Not Track (DNT) browser mechanism is in place.
+
+**Does our site allow third-party behavioral tracking?**
+
+It's also important to note that we do not allow third-party behavioral tracking
+
+**COPPA (Children Online Privacy Protection Act)**
+
+When it comes to the collection of personal information from children under the age of 13 years old, the Children's Online Privacy Protection Act (COPPA) puts parents in control. The Federal Trade Commission, United States' consumer protection agency, enforces the COPPA Rule, which spells out what operators of websites and online services must do to protect children's privacy and safety online.
+
+We do not specifically market to children under the age of 13 years old.
+
+**Fair Information Practices**
+
+The Fair Information Practices Principles form the backbone of privacy law in the United States and the concepts they include have played a significant role in the development of data protection laws around the globe. Understanding the Fair Information Practice Principles and how they should be implemented is critical to comply with the various privacy laws that protect personal information.
+
+**In order to be in line with Fair Information Practices we will take the following responsive action, should a data breach occur:**
+
+We will notify you via email
+
+*   Within 7 business days
+
+We also agree to the Inpidual Redress Principle which requires that inpiduals have the right to legally pursue enforceable rights against data collectors and processors who fail to adhere to the law. This principle requires not only that inpiduals have enforceable rights against data users, but also that inpiduals have recourse to courts or government agencies to investigate and/or prosecute non-compliance by data processors.
+
+**CAN SPAM Act**
+
+The CAN-SPAM Act is a law that sets the rules for commercial email, establishes requirements for commercial messages, gives recipients the right to have emails stopped from being sent to them, and spells out tough penalties for violations.
+
+**We collect your email address in order to:**
+
+*   Send information, respond to inquiries, and/or other requests or questions
+
+**To be in accordance with CANSPAM, we agree to the following:**
+
+If at any time you would like to unsubscribe from receiving future emails, you can email us at [admin@cloudcv.org](mailto:admin@cloudcv.org) and we will promptly remove you from **ALL** correspondence.
+
+**Contacting Us**
+
+If there are any questions regarding this privacy policy, you may contact us using the information below.
+
+EvalAI  
+[admin@cloudcv.org](mailto:admin@cloudcv.org)  
+Last Edited on 2017-04-21
