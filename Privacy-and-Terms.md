@@ -42,7 +42,7 @@ Yes. Cookies are small files that a site or its service provider transfers to yo
 *   Help remember and process the items in the shopping cart.
 *   Compile aggregate data about site traffic and site interactions in order to offer better site experiences and tools in the future. We may also use trusted third-party services that track this information on our behalf.
 
-You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies. You do this through your browser settings. Since browser is a little different, look at your browser's Help Menu to learn the correct way to modify your cookies.
+You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies. You do this through your browser settings. Since the browser is a little different, look at your browser's Help Menu to learn the correct way to modify your cookies.
 
 **If users disable cookies in their browser:**
 
@@ -50,7 +50,7 @@ If you turn cookies off, Some of the features that make your site experience mor
 
 **Third-party disclosure**
 
-We do not sell, trade, or otherwise transfer to outside parties your Personally Identifiable Information.
+We do not sell, trade, or otherwise, transfer to outside parties your Personally Identifiable Information.
 
 **Third-party links**
 
@@ -62,7 +62,7 @@ Google's advertising requirements can be summed up by Google's Advertising Princ
 
 We use Google AdSense Advertising on our website.
 
-Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of the DART cookie enables it to serve ads to our users based on previous visits to our site and other sites on the Internet. Users may opt-out of the use of the DART cookie by visiting the Google Ad and Content Network privacy policy.
+Google, as a third-party vendor, uses cookies to serve ads on our site. Google's use of the DART cookie enables it to serve ads to our users based on previous visits to our site and other sites on the Internet. Users may opt-out of the use of the DART cookie by visiting the Google Ad and Content Network Privacy policy.
 
 **We have implemented the following:**
 
@@ -72,27 +72,23 @@ We, along with third-party vendors such as Google use first-party cookies (such 
 
 **Opting out:**
 
-Users can set preferences for how Google advertises to you using the Google Ad Settings page. Alternatively, you can opt out by visiting the Network Advertising Initiative Opt Out page or by using the Google Analytics Opt Out Browser add on.
+Users can set preferences for how Google advertises to you using the Google Ad Settings page. Alternatively, you can opt-out by visiting the Network Advertising Initiative Opt-Out page or by using the Google Analytics Opt-Out Browser Add-on.
 
 **California Online Privacy Protection Act**
 
-CalOPPA is the first state law in the nation to require commercial websites and online services to post a privacy policy. The law's reach stretches well beyond California to require any person or company in the United States (and conceivably the world) that operates websites collecting Personally Identifiable Information from California consumers to post a conspicuous privacy policy on its website stating exactly the information being collected and those inpiduals or companies with whom it is being shared. - See more at: [http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf](http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf)
+CalOPPA is the first state law in the nation to require commercial websites and online services to post a privacy policy. The law's reach stretches well beyond California to require any person or company in the United States (and conceivably the world) that operates websites collecting Personally Identifiable Information from California consumers to post a conspicuous privacy policy on its website stating exactly the information being collected and those individuals or companies with whom it is being shared. - See more at: [http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf](http://consumercal.org/california-online-privacy-protection-act-caloppa/#sthash.0FdRbT51.dpuf)
 
 **According to CalOPPA, we agree to the following:**
 
 Users can visit our site anonymously.
 
-Once this privacy policy is created, we will add a link to it on our home page or as a minimum, on the first significant page after entering our website.
+Once this privacy policy is created, we will add a link to it on our homepage or as a minimum, on the first significant page after entering our website.
 
 Our Privacy Policy link includes the word 'Privacy' and can easily be found on the page specified above.
 
 You will be notified of any Privacy Policy changes:
 
 *   On our Privacy Policy Page
-
-Can change your personal information:
-
-*   By emailing us
 
 **How does our site handle Do Not Track signals?**
 
@@ -101,12 +97,6 @@ We honor Do Not Track signals and Do Not Track, plant cookies, or use advertisin
 **Does our site allow third-party behavioral tracking?**
 
 It's also important to note that we do not allow third-party behavioral tracking
-
-**COPPA (Children Online Privacy Protection Act)**
-
-When it comes to the collection of personal information from children under the age of 13 years old, the Children's Online Privacy Protection Act (COPPA) puts parents in control. The Federal Trade Commission, United States' consumer protection agency, enforces the COPPA Rule, which spells out what operators of websites and online services must do to protect children's privacy and safety online.
-
-We do not specifically market to children under the age of 13 years old.
 
 **Fair Information Practices**
 
@@ -138,4 +128,4 @@ If there are any questions regarding this privacy policy, you may contact us usi
 
 EvalAI  
 [admin@cloudcv.org](mailto:admin@cloudcv.org)  
-Last Edited on 2017-04-21
+Last Edited on 2017-05-29
