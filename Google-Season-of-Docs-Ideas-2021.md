@@ -108,14 +108,15 @@ A frequent use case for EvalAI is hosting a challenge on a private server to pro
 * Familiarity with photo / video-editing / screen-recording tools
 
 # Measuring Project’s Success
-We deploy our documentation automatically as soon as a pull request is merged to master branch. So, we will publish the documentation as the technical writers are woking and to measure success we will consider two metrics -
+We deploy our documentation automatically as soon as a pull request is merged to the master branch. So, we will publish the documentation as the technical writers are working, and to measure success we will consider two metrics -
 
-* Reduction in number of new challenges requiring  EvalAI-admins’ help in creation.
-* Direct feedback from challenge organizers who used our documentation to create challenges.
+* Reduction in the number of new challenges requiring EvalAI-admins’ help for a period of 3 months after deploying the documentation. The current number of new challenges in a 3-month period is ~25.
+* Direct feedback from challenge organizers who used our documentation to create challenges using a feedback form based on the following metrics (on a scale of 1 to 5) to check for readability, clarity, context,  accuracy, organization, succinctness, completeness, and findability of the documentation. 
 
 We would consider the projects successful when -
-* The number of challenges on EvalAI increases by 25% and EvalAI admins are not in the loop for onboarding those challenges.
-* The number of positive feedbacks we receive from challenge hosts is greater than 90%.
+* The number of queries we received through emails gets reduced by 25% and the time spent on the docs website increases by 25% of the current time.
+* The number of challenges on EvalAI increases by 25% and EvalAI admins are not in the loop for onboarding 50% of those challenges.
+* The number of positive feedbacks we receive from challenge hosts is greater than 70%.
 
 # Project Budget
 |                                                         Budget Item                                                         | Amount | Running Total |       Notes/Justification       |
