@@ -34,7 +34,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users setup challenges with minimal supervision
 
 
-**Mentors** - [Deshraj](https://deshraj.xyz/), https://github.com/DESHRAJ
+**Mentors** - [Deshraj](https://github.com/DESHRAJ), [Rishabh](https://github.com/RishabhJain2018)
 
 **Contact Info:**
 * EvalAI Website: [eval.ai](https://eval.ai)
@@ -64,7 +64,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Add documentation for scaling the server resources
 * Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users set up challenges with minimal supervision
 
-**Mentors** - Ram, Rishabh
+**Mentors** - [Ram](https://github.com/Ram81), [Rishabh](https://github.com/RishabhJain2018)
 
 **Contact Info:**
 * EvalAI Website: [eval.ai](https://eval.ai)
@@ -91,7 +91,7 @@ A frequent use case for EvalAI is hosting a challenge on a private server to pro
 * Add a FAQ section for potential errors while setting up this pipeline
 * Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users setup remote challenges with minimal supervision
 
-**Mentors** - Rishabh
+**Mentors** - [Rishabh](https://github.com/RishabhJain2018)
 
 **Contact Info:**
 * EvalAI Website: [eval.ai](https://eval.ai)
