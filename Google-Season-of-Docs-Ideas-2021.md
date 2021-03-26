@@ -41,3 +41,80 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Familiarity with Git, GitHub, and markdown
 * Familiarity with EvalAI platform
 
+
+### Add docs for code upload challenge hosting and evaluation
+EvalAI provides the feature for evaluating the machine learning model’s code in the containers as opposed to simply evaluating a predictions file. One of the major bottlenecks for the challenge hosts to use this feature is that there is no documentation for setting up this kind of challenge on EvalAI. With this project, we would like to add the documentation for setting up a code upload challenge evaluation on EvalAI. Some of the main tasks in this project would be -
+
+* Update the [EvalAI-CLI](https://cli.eval.ai/) documentation with the new added features and commands.
+* Add documentation and architecture diagrams for the working of evaluation of code upload challenges.
+* Add [missing documentation](https://github.com/Cloud-CV/EvalAI-Starters/tree/master/code_upload_challenge_evaluation) for creating an environment docker container and agent docker container.
+* Add examples for sample code upload challenge environment and agent docker container using the past hosted challenges on EvalAI.
+* Work with one of the mentors to add docs for the various packages installed on the server and why are they installed.
+* Add documentation for the job scheduling on the server and where are all the logs stored for each of the jobs.
+* Add documentation for scaling the server resources.
+
+**Mentors** - Deshraj, Rishabh
+
+**Contact Info:**
+* EvalAI Website: [eval.ai](https://eval.ai)
+* EvalAI Github repository: [CloudCV/EvalAI](https://github.com/Cloud-CV/EvalAI)
+* EvalAI Docs: [http://evalai.readthedocs.io/en/latest](http://evalai.readthedocs.io/en/latest)
+* Gitter Channel: [gitter.im/Cloud-CV](https://gitter.im/Cloud-CV)
+* Mailing list: [groups.google.com/forum/#!forum/cloudcv](https://groups.google.com/forum/#!forum/cloudcv)
+* Email: [team@cloudcv.org](team@cloudcv.org)
+
+**Required Skills**
+* Good, working knowledge of English
+* Familiarity with Git, GitHub, and markdown
+* Familiarity with EvalAI platform
+
+
+### Add docs for remote challenge hosting and evaluation on EvalAI
+One of the features which is very frequently used on EvalAI is hosting an AI challenge such that EvalAI doesn’t have access to the private test data from challenge hosts. The aim of this project is to enrich EvalAI’s [existing documentation](https://github.com/Cloud-CV/EvalAI-Starters/tree/master/remote_challenge_evaluation) such that it won’t involve EvalAI’s admin to get into the loop of hosting such challenges. Some of the main deliverables for this project would be -
+
+* Add documentation and architecture diagrams for the working of remote evaluation of the challenges.
+* Add documentation for pulling the submissions from EvalAI’s challenge queue.
+* Add documentation for updating the EvalAI when the submission is set to “RUNNING” and “FINISHED”.
+* Add a FAQ section for potential errors while setting up this pipeline.
+
+**Mentors** - Deshraj, Rishabh
+
+**Contact Info:**
+* EvalAI Website: [eval.ai](https://eval.ai)
+* EvalAI Github repository: [CloudCV/EvalAI](https://github.com/Cloud-CV/EvalAI)
+* EvalAI Docs: [http://evalai.readthedocs.io/en/latest](http://evalai.readthedocs.io/en/latest)
+* Gitter Channel: [gitter.im/Cloud-CV](https://gitter.im/Cloud-CV)
+* Mailing list: [groups.google.com/forum/#!forum/cloudcv](https://groups.google.com/forum/#!forum/cloudcv)
+* Email: [team@cloudcv.org](team@cloudcv.org)
+
+**Required Skills**
+* Good, working knowledge of English
+* Familiarity with Git, GitHub, and markdown
+* Familiarity with EvalAI platform
+
+
+# Measuring project’s success
+We deploy our documentation automatically as soon as a pull request is merged to master branch. So, we will publish the documentation as the technical writers are woking and to measure success we will consider two metrics -
+
+* Reduction in number of new challenges requiring  EvalAI-admins’ help in creation.
+* Direct feedback from challenge organizers who used our documentation to create challenges.
+
+We would consider the projects successful when -
+* The number of challenges on EvalAI increases by 25% and EvalAI admins are not in the loop for onboarding those challenges.
+* The number of positive feedbacks we receive from challenge hosts is greater than 90%.
+
+# Project budget
+| Budget Item                                                                                                                 | Amount | Running Total | Notes/Justification                                                 |   |
+|-----------------------------------------------------------------------------------------------------------------------------|--------|---------------|---------------------------------------------------------------------|---|
+| Project 1 (Technical Writer) (Run a full-audit for the current documentation and add docs for challenge creation on EvalAI) | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
+| Project 2 (Technical Writer) (Add docs for code upload challenge hosting and evaluation)                                    | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
+| Project 3 (Technical Writer) (Add docs for remote challenge hosting and evaluation on EvalAI)                               | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
+| Mentor Stipend                                                                                                              | $2700  | $10200        | 3 Mentor Stipends * 300 * 3 months =  2700                          |   |
+| Project Swag                                                                                                                | $200   | $10400        | Stickers for EvalAI and CloudCV logo                                |   |
+| Total                                                                                                                       |        | $10400        |                                                                     |   |
+
+
+#  Additional information
+## Previous experience with technical writers or documentation
+
+## Previous participation in Season of Docs, Google Summer of Code or others:
