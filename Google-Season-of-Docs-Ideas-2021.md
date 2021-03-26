@@ -50,6 +50,8 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Familiarity with EvalAI platform
 * Familiarity with photo / video-editing / screen-recording tools
 
+***
+
 ### Add docs for code upload challenge hosting and evaluation on EvalAI
 [EvaLAI](https://eval.ai) provides the feature for evaluating the machine learning model’s code in the containers as opposed to simply evaluating a prediction file. This feature has seen rapid development in the past year or so. We have seen an inflection point in the number of hosts that want to utilize this feature. To enable this large-scale adoption, we want to create extensive documentation for setting up a code upload challenge evaluation on EvalAI. Some of the main tasks in this project would be -
 
@@ -78,6 +80,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Familiarity with EvalAI platform
 * Familiarity with photo / video-editing / screen-recording tools
 
+***
 
 ### Add docs for remote challenge hosting and evaluation on EvalAI
 A frequent use case for EvalAI is hosting a challenge on a private server to protect the test data. The aim of this project is to enrich EvalAI’s existing documentation such that it won’t involve EvalAI’s admin to get into the loop of hosting such challenges. Some of the main deliverables for this project would be -
@@ -126,5 +129,7 @@ We would consider the projects successful when -
 
 #  Additional information
 ## Previous experience with technical writers or documentation
+
+***
 
 ## Previous participation in Season of Docs, Google Summer of Code or others:
