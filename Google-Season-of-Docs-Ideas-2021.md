@@ -23,7 +23,7 @@ EvalAI’s documentation is built using the markdown and [Sphinx](https://www.sp
 
 ## Project Ideas
 
-### Run a full-audit for the current documentation and add docs for challenge creation on EvalAI
+### Idea 1: Run a full-audit for the current documentation and add docs for challenge creation on EvalAI
 The current documentation for EvalAI is outdated and inconsistent at multiple places due to the continuous development of the project since 2016. The main goal for this project is to go through the entire current documentation, check it for inconsistencies, and create a friction log for one of the most important use cases on EvalAI, i.e. challenge creation. The challenge creation includes an end-to-end pipeline for creating the challenge config, uploading it on EvalAI, and running the workers for evaluation. Some of the main tasks in this project will include -
 
 * Read the current documentation, follow the onboarding instructions for new challenge organizers and check for inconsistencies
@@ -52,7 +52,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 
 ***
 
-### Add docs for code upload challenge hosting and evaluation on EvalAI
+### Idea 2: Add docs for code upload challenge hosting and evaluation on EvalAI
 [EvalAI](https://eval.ai) provides the feature for evaluating the machine learning model’s code in the containers as opposed to simply evaluating a prediction file. This feature has seen rapid development in the past year or so. We have seen an inflection point in the number of hosts that want to utilize this feature. To enable this large-scale adoption, we want to create extensive documentation for setting up a code upload challenge evaluation on EvalAI. Some of the main tasks in this project would be -
 
 * Update the [EvalAI-CLI](https://cli.eval.ai/) documentation with the new added features and commands
@@ -82,7 +82,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 
 ***
 
-### Add docs for remote challenge hosting and evaluation on EvalAI
+### Idea 3: Add docs for remote challenge hosting and evaluation on EvalAI
 A frequent use case for EvalAI is hosting a challenge on a private server to protect the test data. The aim of this project is to enrich EvalAI’s existing documentation such that it won’t involve EvalAI’s admin to get into the loop of hosting such challenges. Some of the main deliverables for this project would be -
 
 * Add documentation and architecture diagrams for the working of remote evaluation of the challenges
@@ -117,7 +117,7 @@ We would consider the projects successful when -
 * The number of challenges on EvalAI increases by 25% and EvalAI admins are not in the loop for onboarding those challenges.
 * The number of positive feedbacks we receive from challenge hosts is greater than 90%.
 
-# Project budget
+# Project Budget
 |                                                         Budget Item                                                         | Amount | Running Total |       Notes/Justification       |
 |:---------------------------------------------------------------------------------------------------------------------------:|:------:|:-------------:|:-------------------------------:|
 | Project 1 (Technical Writer) ([Run a full-audit for the current documentation and add docs for challenge creation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#run-a-full-audit-for-the-current-documentation-and-add-docs-for-challenge-creation-on-evalai)) |  $4200 |     $4200     | 10hr/week @ $30/hr for 14 weeks |
