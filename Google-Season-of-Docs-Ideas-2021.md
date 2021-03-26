@@ -19,19 +19,19 @@ Current Status - [EvalAI](https://eval.ai) has been live for 4 years and we have
 
 ## How is EvalAI's documentation built?
 
-EvalAI’s documentation is built using the markdown and [Sphinx](https://www.sphinx-doc.org/en/master/). [Sphinx](https://www.sphinx-doc.org/en/master/) is a tool that generates the static HTML files and they are hosted using [Read the Docs](https://readthedocs.org/). The latest documentation is available [here](https://evalai.readthedocs.io/en/latest/intro.html).
+[EvalAI's](https://eval.ai) documentation is built using the markdown and [Sphinx](https://www.sphinx-doc.org/en/master/). [Sphinx](https://www.sphinx-doc.org/en/master/) is a tool that generates the static HTML files and they are hosted using [Read the Docs](https://readthedocs.org/). The latest documentation is available [here](https://evalai.readthedocs.io/en/latest/intro.html).
 
 ## Project Ideas
 
-### Idea 1: Run a full-audit for the current documentation and add docs for challenge creation on EvalAI
+### Idea 1: Run a full audit for the current documentation and add docs for challenge creation on EvalAI
 The current documentation for EvalAI is outdated and inconsistent at multiple places due to the continuous development of the project since 2016. The main goal for this project is to go through the entire current documentation, check it for inconsistencies, and create a friction log for one of the most important use cases on EvalAI, i.e. challenge creation. The challenge creation includes an end-to-end pipeline for creating the challenge config, uploading it on EvalAI, and running the workers for evaluation. Some of the main tasks in this project will include -
 
 * Read the current documentation, follow the onboarding instructions for new challenge organizers and check for inconsistencies
 * Create a document for missing documentation in the challenge creation process
-* Add the missing documentation for challenge creation using zip file and using GitHub
+* Add the missing documentation for challenge creation using a zip file and using GitHub
 * Add the documentation for running the challenge workers locally and on EvalAI
 * Add FAQ section for challenge hosts to address common errors
-* Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users setup challenges with minimal supervision
+* Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users set up challenges with minimal supervision
 
 
 **Mentors** - [Deshraj](https://github.com/DESHRAJ), [Rishabh](https://github.com/RishabhJain2018)
