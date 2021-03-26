@@ -29,12 +29,12 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 **Mentors** - Deshraj, Rishabh
 
 **Contact Info:**
-EvalAI Website: [eval.ai](https://eval.ai)
-EvalAI Github repository: [CloudCV/EvalAI](https://github.com/Cloud-CV/EvalAI)
-EvalAI Docs: [http://evalai.readthedocs.io/en/latest](http://evalai.readthedocs.io/en/latest)
-Gitter Channel: [gitter.im/Cloud-CV](https://gitter.im/Cloud-CV)
-Mailing list: [groups.google.com/forum/#!forum/cloudcv](https://groups.google.com/forum/#!forum/cloudcv)
-Email: [team@cloudcv.org](team@cloudcv.org)
+* EvalAI Website: [eval.ai](https://eval.ai)
+* EvalAI Github repository: [CloudCV/EvalAI](https://github.com/Cloud-CV/EvalAI)
+* EvalAI Docs: [http://evalai.readthedocs.io/en/latest](http://evalai.readthedocs.io/en/latest)
+* Gitter Channel: [gitter.im/Cloud-CV](https://gitter.im/Cloud-CV)
+* Mailing list: [groups.google.com/forum/#!forum/cloudcv](https://groups.google.com/forum/#!forum/cloudcv)
+* Email: [team@cloudcv.org](team@cloudcv.org)
 
 **Required Skills**
 * Good, working knowledge of English
