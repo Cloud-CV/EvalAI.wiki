@@ -4,16 +4,16 @@ Welcome, and thank you for your interest in CloudCV/EvalAI!
 
 CloudCV began in the summer of 2013 as a research project within the Machine Learning and Perception lab at Virginia Tech (now at Georgia Tech), with the ambitious goal of making platforms to make AI research more reproducible. We’re a young community working towards enabling developers, researchers, and fellow students to build, compare and share state-of-the-art Artificial Intelligence algorithms. We have participated in the past seven installments (2013 - 2021) of [Google Summer of Code](https://summerofcode.withgoogle.com/), over the course of which our students built several excellent tools and features.
 
-We are working on building an open-source platform, [EvalAI](https://eval.ai), for evaluating and comparing machine learning (ML) and artificial intelligence algorithms (AI) at scale. [EvalAI](https://eval.ai) is built to provide a scalable solution to the AI research community to fulfill the critical need of evaluating machine learning models with static ground truth data or with the help of humans. This will help researchers, students, and data scientists to create, collaborate, and participate in AI challenges organized around the globe. By simplifying and standardizing the process of benchmarking these models, EvalAI seeks to lower the barrier to entry for participating in the global scientific effort to push the frontiers of machine learning and artificial intelligence, thereby increasing the rate of measurable progress in this domain.
+We are working on building an open-source platform, [EvalAI](https://eval.ai), for evaluating and comparing machine learning (ML) and artificial intelligence algorithms (AI) at scale. [EvalAI](https://eval.ai) is built to provide a scalable solution to the AI research community to fulfill the critical need of evaluating machine learning models with static ground truth data or with the help of humans. This will help researchers, students, and data scientists to create, collaborate, and participate in AI challenges organized around the globe. By simplifying and standardizing the process of benchmarking these models, [EvalAI](https://eval.ai) seeks to lower the barrier to entry for participating in the global scientific effort to push the frontiers of machine learning and artificial intelligence, thereby increasing the rate of measurable progress in this domain.
 
 # About EvalAI
 
 [EvalAI](https://eval.ai) is an open-source platform that is helping to simplify and standardize the process of benchmarking AI models. It helps researchers, students, and data scientists to create, collaborate, and participate in AI challenges organized around the globe.
 
-We believe that the progress on several important problems in Computer Vision (CV) and Artificial Intelligence (AI) has been driven by the introduction of bold new tasks coupled with the curation of large, realistic datasets. Not only do these tasks and datasets establish new problems and provide data necessary to analyze them, but more importantly they also establish reliable benchmarks where proposed solutions and hypotheses can be tested – an essential part of the scientific process. We are helping the AI community to host these tasks and datasets without any friction on our platform to measure the progress in this domain. At [EvaLAI](https://eval.ai), we think that the infrastructural logistics for hosting a test dataset shouldn’t be a problem. 
+We believe that the progress on several important problems in Computer Vision (CV) and Artificial Intelligence (AI) has been driven by the introduction of bold new tasks coupled with the curation of large, realistic datasets. Not only do these tasks and datasets establish new problems and provide data necessary to analyze them, but more importantly they also establish reliable benchmarks where proposed solutions and hypotheses can be tested – an essential part of the scientific process. We are helping the AI community to host these tasks and datasets without any friction on our platform to measure the progress in this domain. At [EvalAI](https://eval.ai), we think that the infrastructural logistics for hosting a test dataset shouldn’t be a problem. 
 
 
-**Current Status -** [EvalAI](https://eval.ai) has been live for 4 years and we have hosted **100+ AI challenges** with **10,000+ users**, who have created **100,000+ submissions**. Several **organizations from industry such as Facebook, Google, IBM, eBay, etc.** and **academia such as Stanford, CMU, MIT, Georgia Tech, etc.** are using it and its forked version for hosting their internal challenges instead of reinventing the wheel.
+Current Status - [EvalAI](https://eval.ai) has been live for 4 years and we have hosted **100+ AI challenges** with **10,000+ users**, who have created **100,000+ submissions**. Several **organizations from industry such as Facebook, Google, IBM, eBay, etc.** and **academia such as Stanford, CMU, MIT, Georgia Tech, etc.** are using it and its forked version for hosting their internal challenges instead of reinventing the wheel.
 
 # EvalAI's Documentation
 
@@ -34,7 +34,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 * Add screenshots, GIFS, of various common scenarios, video walkthroughs to help users setup challenges with minimal supervision
 
 
-**Mentors** - Deshraj, Rishabh
+**Mentors** - [Deshraj](https://deshraj.xyz/), https://github.com/DESHRAJ
 
 **Contact Info:**
 * EvalAI Website: [eval.ai](https://eval.ai)
