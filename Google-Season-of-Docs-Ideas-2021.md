@@ -105,6 +105,7 @@ A frequent use case for EvalAI is hosting a challenge on a private server to pro
 * Good, working knowledge of English
 * Familiarity with Git, GitHub, and markdown
 * Familiarity with EvalAI platform
+* Familiarity with photo / video-editing / screen-recording tools
 
 # Measuring project’s success
 We deploy our documentation automatically as soon as a pull request is merged to master branch. So, we will publish the documentation as the technical writers are woking and to measure success we will consider two metrics -
