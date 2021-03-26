@@ -121,12 +121,12 @@ We would consider the projects successful when -
 # Project Budget
 |                                                         Budget Item                                                         | Amount | Running Total |       Notes/Justification       |
 |:---------------------------------------------------------------------------------------------------------------------------:|:------:|:-------------:|:-------------------------------:|
-| Project 1 (Technical Writer) ([Run a full-audit for the current documentation and add docs for challenge creation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#run-a-full-audit-for-the-current-documentation-and-add-docs-for-challenge-creation-on-evalai)) |  $4200 |     $4200     | 10hr/week @ $30/hr for 14 weeks |
-|                   Project 2 (Technical Writer) ([Add docs for code upload challenge hosting and evaluation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#add-docs-for-code-upload-challenge-hosting-and-evaluation-on-evalai))                  |  $4200 |     $8400     | 10hr/week @ $30/hr for 14 weeks |
-|                Project 3 (Technical Writer) ([Add docs for remote challenge hosting and evaluation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#add-docs-for-remote-challenge-hosting-and-evaluation-on-evalai))                |  $4200 |     $12600    | 10hr/week @ $30/hr for 14 weeks |
-|                                                        Mentor Stipend                                                       |  $1500 |     $14100    | 3 Mentor Stipends * 500 = $1500 |
-|                                                         Project Swag                                                        |  $200  |     $14300    | Stickers for CloudCV and EvalAI |
-|                                                            Total                                                            |        |     $14300    |                                 |
+| Project 1 (Technical Writer) ([Run a full-audit for the current documentation and add docs for challenge creation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#run-a-full-audit-for-the-current-documentation-and-add-docs-for-challenge-creation-on-evalai)) |  $4,200 |     $4,200     | 10hr/week @ $30/hr for 14 weeks |
+|                   Project 2 (Technical Writer) ([Add docs for code upload challenge hosting and evaluation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#add-docs-for-code-upload-challenge-hosting-and-evaluation-on-evalai))                  |  $4,200 |     $8,400     | 10hr/week @ $30/hr for 14 weeks |
+|                Project 3 (Technical Writer) ([Add docs for remote challenge hosting and evaluation on EvalAI](https://github.com/Cloud-CV/EvalAI/wiki/Google-Season-of-Docs-Ideas-2021#add-docs-for-remote-challenge-hosting-and-evaluation-on-evalai))                |  $4,200 |     $12,600    | 10hr/week @ $30/hr for 14 weeks |
+|                                                        Mentor Stipend                                                       |  $1,500 |     $14,100    | 3 Mentor Stipends * 500 = $1500 |
+|                                                         Project Swag                                                        |  $200  |     $14,300    | Stickers for CloudCV and EvalAI |
+|                                                            Total                                                            |        |     $14,300    |                                 |
 
 
 #  Additional information
@@ -137,7 +137,7 @@ We would consider the projects successful when -
 ***
 
 ## Previous participation in Season of Docs, Google Summer of Code or others
-Continuous & subsequent participation in GSoC (2014 - 2021) & GCI (2017 - 2020) programs help us to stay connected with the community. As an organization, we learn a lot in terms of skills such as communication, mentoring students, etc. It has helped us to improve our projects in terms of documentation, features & also helped us to simplify the setup procedures to onboard new students. We always take feedback from our GSoC & GCI students & incorporate it in order to make these programs even better for the upcoming students.
+Continuous & subsequent participation in [GSoC](https://gsoc.cloudcv.org/) (2014 - 2021) & [GCI](http://gci.cloudcv.org/) (2017 - 2020) programs help us to stay connected with the community. As an organization, we learned a lot in terms of skills such as communication, mentoring students, etc. It has helped us to improve our projects in terms of documentation, features & also helped us to simplify the setup procedures to onboard new students. We always take feedback from our GSoC & GCI students & incorporate it in order to make these programs even better for the upcoming students.
 
 CloudCV has had an excellent track record with “graduated” GSoC students. For instance, 2 GSoC 2020 students have been actively maintaining their projects even after GSoC. Students that showcase good knowledge of the codebase and are eager to contribute are granted commit access to the project repository.
 
