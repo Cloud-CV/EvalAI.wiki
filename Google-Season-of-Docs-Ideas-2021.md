@@ -53,7 +53,7 @@ The current documentation for EvalAI is outdated and inconsistent at multiple pl
 ***
 
 ### Add docs for code upload challenge hosting and evaluation on EvalAI
-[EvaLAI](https://eval.ai) provides the feature for evaluating the machine learning model’s code in the containers as opposed to simply evaluating a prediction file. This feature has seen rapid development in the past year or so. We have seen an inflection point in the number of hosts that want to utilize this feature. To enable this large-scale adoption, we want to create extensive documentation for setting up a code upload challenge evaluation on EvalAI. Some of the main tasks in this project would be -
+[EvalAI](https://eval.ai) provides the feature for evaluating the machine learning model’s code in the containers as opposed to simply evaluating a prediction file. This feature has seen rapid development in the past year or so. We have seen an inflection point in the number of hosts that want to utilize this feature. To enable this large-scale adoption, we want to create extensive documentation for setting up a code upload challenge evaluation on EvalAI. Some of the main tasks in this project would be -
 
 * Update the [EvalAI-CLI](https://cli.eval.ai/) documentation with the new added features and commands
 * Add documentation and architecture diagrams for the working of evaluation of code upload challenges
