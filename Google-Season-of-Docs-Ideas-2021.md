@@ -104,14 +104,14 @@ We would consider the projects successful when -
 * The number of positive feedbacks we receive from challenge hosts is greater than 90%.
 
 # Project budget
-| Budget Item                                                                                                                 | Amount | Running Total | Notes/Justification                                                 |   |
-|-----------------------------------------------------------------------------------------------------------------------------|--------|---------------|---------------------------------------------------------------------|---|
-| Project 1 (Technical Writer) (Run a full-audit for the current documentation and add docs for challenge creation on EvalAI) | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
-| Project 2 (Technical Writer) (Add docs for code upload challenge hosting and evaluation)                                    | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
-| Project 3 (Technical Writer) (Add docs for remote challenge hosting and evaluation on EvalAI)                               | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |   |
-| Mentor Stipend                                                                                                              | $2700  | $10200        | 3 Mentor Stipends * 300 * 3 months =  2700                          |   |
-| Project Swag                                                                                                                | $200   | $10400        | Stickers for EvalAI and CloudCV logo                                |   |
-| Total                                                                                                                       |        | $10400        |                                                                     |   |
+| Budget Item                                                                                                                 | Amount | Running Total | Notes/Justification                                                 |
+|-----------------------------------------------------------------------------------------------------------------------------|--------|---------------|---------------------------------------------------------------------|
+| Project 1 (Technical Writer) (Run a full-audit for the current documentation and add docs for challenge creation on EvalAI) | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |
+| Project 2 (Technical Writer) (Add docs for code upload challenge hosting and evaluation)                                    | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |
+| Project 3 (Technical Writer) (Add docs for remote challenge hosting and evaluation on EvalAI)                               | $2500  | $2500         | Technical writer audit, update, test, and publish new documentation |
+| Mentor Stipend                                                                                                              | $2700  | $10200        | 3 Mentor Stipends * 300 * 3 months =  2700                          |
+| Project Swag                                                                                                                | $200   | $10400        | Stickers for EvalAI and CloudCV logo                                |
+| Total                                                                                                                       |        | $10400        |                                                                     |                                                                  |   |
 
 
 #  Additional information
