@@ -134,3 +134,8 @@ We would consider the projects successful when -
 ***
 
 ## Previous participation in Season of Docs, Google Summer of Code or others:
+Continuous & subsequent participation in GSoC (2014 - 2021) & GCI (2017 - 2020) programs help us to stay connected with the community. As an organization, we learn a lot in terms of skills such as communication, mentoring students, etc. It has helped us to improve our projects in terms of documentation, features & also helped us to simplify the setup procedures to onboard new students. We always take feedback from our GSoC & GCI students & incorporate it in order to make these programs even better for the upcoming students.
+
+CloudCV has had an excellent track record with “graduated” GSoC students. For instance, 2 GSoC 2020 students have been actively maintaining their projects even after GSoC. Students that showcase good knowledge of the codebase and are eager to contribute are granted commit access to the project repository.
+
+Since we have already mentored a lot of students during GSoC and GCI programs, we plan the project timelines in advance, maintain an informal and friendly working environment, try to ensure that students feel included in the community, and never hesitate to reach out to mentors. We also help them in low-level tasks for the projects. Moreover, we try to retain students with the organization and projects so as to give them an opportunity to learn about other aspects of the project such as software development like performance, operations, and infrastructure as well; all these factors help keep students motivated to become long-term contributors.
