@@ -107,7 +107,7 @@ A frequent use case for EvalAI is hosting a challenge on a private server to pro
 * Familiarity with EvalAI platform
 * Familiarity with photo / video-editing / screen-recording tools
 
-# Measuring project’s success
+# Measuring Project’s Success
 We deploy our documentation automatically as soon as a pull request is merged to master branch. So, we will publish the documentation as the technical writers are woking and to measure success we will consider two metrics -
 
 * Reduction in number of new challenges requiring  EvalAI-admins’ help in creation.
